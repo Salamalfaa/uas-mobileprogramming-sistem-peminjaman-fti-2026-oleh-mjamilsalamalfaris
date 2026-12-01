@@ -1,5 +1,4 @@
-<div align="center">
-  <img src="icon-images/logo-sipinjam-ikon.png" alt="Logo SiPinjam FTI" width="104" />
+
   <h1>SiPinjam FTI</h1>
   <p><strong>Sistem Informasi Peminjaman Inventaris</strong><br />Fakultas Teknik dan Informatika · Universitas Hasyim Asy'ari</p>
   <p>
